@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Math Formula</title>
+</head>
+<body class="flex">
+    <div class="container">
+        <!-- ---------------------------------------------------------------Answer -->
+        <p id="result">Answer</p>
+        <form class="form">
+            <!-- ---------------------------------------------------------------InputA -->
+            <label for="inputA">InputA
+                <input type="number" name="inputA" class="inputstyle" id="inputA">
+            </label>
+            <!-- ---------------------------------------------------------------InputB -->
+            <label for="inputB">InputB
+                <input type="number" name="inputB" class="inputstyle" id="inputB">
+            </label>
+            <!-- ---------------------------------------------------------------dropdown -->
+            <label for="dropdown">
+                <select name="dropdown" id="dropdown" class="inputstyle">
+                    <option value="round">Round Off  .round</option>
+                    <option value="floor">Round Down .floor(x)</option>
+                    <option value="ceil">Round Up .ceil(x)</option>
+                    <option value="trunc">Remove Decimal .trunc(x)</option>
+                    <option value="pow">Calculate Power .pow(x,^)</option>
+                    <option value="sqrt">Calculate Square Root .sqrt(x)</option>
+                    <option value="log">Calculate Log .log(x)</option>
+                    <option value="sin">Calculate Sin .sin(x)</option>
+                    <option value="cos">Calculate Cos .cos(x)</option>
+                    <option value="tan">Calculate Tan .tan(x)</option>
+                    <option value="abs">Convert -n To +n .abs(x)</option>
+                    <option value="sign">Display Sign -1,1 .sign(x)</option>
+                    <option value="min">Calculate Minimum .min(x,y,z)</option>
+                    <option value="max">Calculate Maximum .max(x,y,z)</option>
+                </select>
+            </label>
+            <!-- ---------------------------------------------------------------btn -->
+            <div class="flex margin-top">
+                <button type="button" id="calculate" class="inputstyle">Calculate</button>
+            </div>
+        </form>
+    </div>    
+    
+    <script src="script.js"></script>
+</body>
+</html>

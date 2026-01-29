@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dice Roller</title>
+</head>
+<body>
+<!-- ---------------------------------------------------nav -->
+    <nav>
+        <div class="navLeft">
+            <h1>Dice Roller</h1>
+        </div>
+
+        <div class="navRight">
+            <ul>
+                <li>Projects</li>
+                <li>Our Team</li>
+                <li>About Us</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+    </nav>
+<!-- ---------------------------------------------------mian -->
+<main>
+    <div id="inputsField">
+        <h2>Dice Roller</h2>
+        <div id="diceNumbersInput">
+            <label for="diceNumbers">Number Of Dices:</label>
+            <input id="diceNumbers" type="number" value="1" >
+        </div>
+        <button id="rollDiceBtn" onclick=rollDice()>Roll Dice</button>
+        <p id="dicesResult">Dice:</p>
+        <div id="diceImages">
+
+        </div>
+
+    </div>
+</main>
+<!-- ---------------------------------------------------script -->
+    <script src="script.js"></script>
+</body>
+</html>

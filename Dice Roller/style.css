@@ -1,0 +1,102 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    color: white;
+    min-height: 100vh;
+    background: url(bg.jpg) center/cover;
+}
+nav{
+    height: 10vh;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    min-width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: .8rem;
+    background: rgba(79, 76, 76, 0.669);
+    backdrop-filter: blur(10px);
+    padding: .8rem;
+}
+h1{
+    cursor: default;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+    align-items: center;
+    gap: 4rem;
+    list-style: none;
+}
+ul li:hover{
+    color: hsl(0, 0%, 81%);
+    cursor: pointer;
+
+}
+/* ------------------------------------------------------main */
+main{
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#inputsField{
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: rgba(79, 76, 76, 0.669);
+    border-radius: .4rem;
+}
+
+#diceNumbers{
+    padding: .8rem;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+#diceNumbersInput{
+    width: 100%;
+
+}
+
+#rollDiceBtn{
+    padding: .8rem;
+    width: 100%;
+    background-color: rgb(115, 115, 255);
+    color: white;
+    border: none;
+
+}
+#rollDiceBtn:hover{
+    background-color: rgb(135, 135, 252);
+}
+#rollDiceBtn:active{
+    background-color: rgb(150, 150, 254);
+}
+#dicesResult{
+    width: 100%;
+    overflow-wrap: break-word;
+}
+#diceImages{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+    flex: 1 1 auto;
+    gap: .4rem;
+    width: 100%;
+}

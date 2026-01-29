@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: url(wp9778922-the-medium-ps5-wallpapers.jpg) center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh ;
+    overflow: hidden;
+}
+.wrapper{
+    margin: 10px;
+    padding: 30px;
+    width: max(30%,200px);
+    height: 15em;
+    background-color: rgba(206, 206, 206, 0.3);
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0px 0px 15px 2px rgb(0, 0, 0) ;
+}
+
+.btns button{
+    background-color: rgb(220 148 98);
+    padding: 10px;
+    width: 90px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 6px;
+
+}
+.btns button:hover{
+    background-color: rgb(242, 183, 141);
+    border: 2px solid rgb(215, 144, 94);
+    transition: 300ms ease  ;
+    transform: scale(1.1);
+    padding: 10px;
+    width: 90px;
+
+}
+.btns button:focus-visible{
+    outline: none;
+    background-color: rgb(225, 161, 114);
+    border: 2px solid rgb(215, 144, 94);
+
+    
+}
+output{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+@media (max-width: 600px){
+.wrapper{
+    width: 50vw;
+    height: 50vh;
+}
+}
