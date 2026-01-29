@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+body{
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+    overflow-x: hidden;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center; */
+}
+/* ------------------------------------------------------------------------------------------nav */
+nav{
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+}
+.logo{
+    font-size: larger;
+    font-weight: bolder;
+}
+.breadcrumbs>ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}   
+.navbtn{
+    padding: 10px;
+    border: 1.5px solid black;
+    border-radius: 8px;
+    background: transparent;
+    background: black;
+    color: white;
+}
+/* ------------------------------------------------------------------------------------------hero */
+.hero{
+    padding-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+}
+h1{
+    font-size: 4em;
+    font-weight: 500;
+    text-align: start;
+    line-height: 70px;
+}
+p{
+    padding-top:30px ;
+}
+.heroleft{
+    width: 43.3vw;
+}
+.heroright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 43.3vw;
+}
+
+/* ------------------------------------------------------------------------------------------------js */
+.inoutput{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    /* gap: 0px 50px; */
+}
+.inoutputLeft{
+    background: rgb(231, 231, 231);
+    min-height: 150px;
+    border: 1.5px solid black;
+    /* width: 20px; */
+    border-radius: 20px;
+    width: 30.3vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 6px 0px  0px rgb(45, 45, 45);
+
+}
+.inoutputLeft>input{
+    padding: 5px;
+}
+.inoutputRight{
+    background: rgb(195, 251, 112);
+    min-height: 150px;
+    border: 1.5px solid black;
+    /* width: 20px; */
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 30px;
+    width: 30.3vw;
+    box-shadow: 0px 6px 0px  0px rgb(45, 45, 45);
+}
+#submitbtn{
+    margin-top: 10px;
+    padding: 5px 55px;
+    border: 1.5px solid black;
+    border-radius: 8px;
+    background: black;
+    color: white;
+}
+.green{
+    background-color: greenyellow;
+}
