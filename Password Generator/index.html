@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Password Generator</title>
+</head>
+<body>
+    <nav>
+        <div class="navLeft">
+            Passwod Generator
+        </div>
+
+        <div class="navRight">
+            <ul>
+                <li>Projects</li>
+                <li>Our Team</li>
+                <li>About Us</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main>
+        <div class="passwordWrapper">
+
+            <div class="checkBoxes">
+                <label for="upperCase">Include UPPERCASE Letters</label>
+                <input id="upperCase" type="checkbox" checked>
+            </div>
+            <div class="checkBoxes">
+                <label for="lowerCase">Include lowercase Letters</label>
+                <input id="lowerCase" type="checkbox" checked>
+            </div>
+            <div class="checkBoxes">
+                <label for="numbers">Include Numbers 012--89</label>
+                <input id="numbers" type="checkbox" checked>
+            </div>
+            <div class="checkBoxes">
+                <label for="symbols">Include Symbols !@#$%^</label>
+                <input id="symbols" type="checkbox" checked>
+            </div>
+            <div class="ranges">
+                <label for="passwordRange">Select Password Size</label>
+                <input id="passwordRange" type="range" >
+            </div>
+
+            <button id="genratePassword">Genrate Password</button>
+
+            <div id="genratedPassword"></div>
+        </div>        
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
