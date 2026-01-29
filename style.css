@@ -1,0 +1,154 @@
+:root{
+    --primaryColor:rgb(33, 128, 98);
+    --searchBackground:rgba(118, 211, 182, 0.527);
+    --fontBlack:rgb(0, 0, 0);
+    --fontWhite:rgb(255, 255, 255);
+    --navBtnColors:rgb(145, 145, 145);
+    --noBgNavBtnsColor:rgb(255, 255, 255);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: var(--fontBlack);
+}
+/* ----------------------------------------------------navbar */
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+
+}
+/* ----------------------------------------------------navbar */
+nav{
+    width: 100% ;
+    min-height: 60px;
+    padding: 0px 30px;
+    background: var(--primaryColor);
+    white-space: nowrap;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+}
+.navInLineLeft{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    justify-content:start;
+    align-items: center;
+    gap: 6px;
+}
+.navInLineRight{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    gap: 6px;
+}
+.searchBar{
+    max-width: 400px;
+    background: var(--searchBackground);
+    border: none;
+    border-radius: 30px;
+    padding: 7px 7px 7px 16px;
+    cursor: text;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    flex: 1 1 auto;
+}
+#searchInput{
+    background: transparent;
+    border: none;
+    outline: none;
+}
+.navBtns{
+    padding: 10px 20px;
+    background: var(--fontBlack);
+    border-radius: 20px;
+    border: none;
+    color: var(--fontWhite);
+}
+.noBgNavBtns{
+    padding: 10px 12px;
+    background: transparent;
+    border: none;
+    border-radius: 20px;
+}
+
+
+/* ----------------------------------------------------grids */
+.wrapper{
+    width: 100%;
+    background: var(--primaryColor);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 2rem 1rem;
+    padding: 1.2rem 3rem;
+}
+.wrapper>div>div{
+    border-radius: 6px;
+    padding: 100px 100px
+}
+.projectcardsa{
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+#Counter{
+    background: url(assets/imges/Counter.png) center/cover no-repeat;
+}
+#Math_Formulas{
+    background: url(assets/imges/Math_Formulas.png) center/cover no-repeat;
+}
+
+#Game_Login{
+    background: url(assets/imges/Game_Login.png) center/cover no-repeat;
+}
+#Responsive_div{
+    background: url(assets/imges/Responsive_div.png) center/cover no-repeat;
+}
+#Random_Number{
+    background: url(assets/imges/Random_Number.png) center/cover no-repeat;
+}
+#String_Manipulator{
+    background: url(assets/imges/String_Manipulator.png) center/cover no-repeat;
+}
+#Spotify_Clone{
+    background: url(assets/imges/Spotify_Clone.png) center/cover no-repeat;
+}
+#Calculator{
+    background: url(assets/imges/Calculator.png) center/cover no-repeat;
+}
+#Dsa_Project{
+    background: url(assets/imges/Dsa_Project.png) center/cover no-repeat;
+}
+#Agile_Project{
+    background: url(assets/imges/Agile_Project.png) center/cover no-repeat;
+}
+#Number_Guessing{
+    background: url(assets/imges/Number_Guessing.png) center/cover no-repeat;
+}
+#Temperature_Converter{
+    background: url(assets/imges/Temperature_Converter.png) center/cover no-repeat;
+}
+#Dice_Roller{
+    background: url(assets/imges/Dice_Roller.png) center/cover no-repeat;
+}
+#Password_Generator{
+    background: url(assets/imges/Password_Generator.png) center/cover no-repeat;
+}
