@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <div class="app-container">
+<!-- This is a header----------------------------------------------------------------- -->
+<header class="heading box">
+    <h1>Weather App</h1>
+</header>
+
+<!-- This is the main app----------------------------------------------------------------- -->
+<main>
+<!-- This is a searchbar----------------------------------------------------------------- -->
+<section class="search box">
+    <label>
+        <img src="assets/svgs/search.svg" alt="">
+        <input id="searchid" type="search" placeholder="Enter a city name">
+    </label>
+</section>
+
+<!-- ALL details about todays weather------------------------------------------------------ -->
+<section class="today-weather box">
+    <div class="today-info">
+        <div class="today-left">
+            <h2 id="day" >Monday</h2>
+            <p id="date" >September 1 2026</p>            
+            <p><span id="city">City</span>,&nbsp;<span id="country">Country</span></p>            
+        </div>
+        
+        <div class="today-right">
+            <p class="icon" id="weatherIconElement">☀️</p>            
+            <h2><span id="temperature">0</span> °C</h2>   
+            <p id="weatherCodesStatement" >Scattered Clouds</p>   
+        </div>
+    </div>
+
+        <div class="today-details">
+            <p>Precipitation : <span id="precipitation">0</span>%</p>            
+            <p>Humidity : <span id="humidity">69</span>%</p>            
+            <p>Wind Speed : <span id="windSpeed">3.93</span>&nbsp;km/h</p>         
+        </div>        
+</section>
+            
+<!-- All details about tomarrows weather------------------------------------------------------ -->
+<section class="otherday-weather">
+    <div class="otherday-box box">
+            <p id="dayOneElement">Monday</p>
+            <p class="icon" id="dayOneIconElement">☀️</p>
+            <p><span id="dayOneTemperatureElement">21</span>°C</p>
+            <p id="dayOneStatementElement">Clear Sky</p>
+    </div>
+
+    <div class="otherday-box box">
+            <p id="dayTwoElement">Monday</p>
+            <p class="icon" id="dayTwoIconElement">☀️</p>
+            <p><span id="dayTwoTemperatureElement">21</span>°C</p>
+            <p id="dayTwoStatementElement">Clear Sky</p>
+    </div>
+
+    <div class="otherday-box box">
+            <p id="dayThreeElement">Monday</p>
+            <p class="icon" id="dayThreeIconElement">☀️</p>
+            <p><span id="dayThreeTemperatureElement">21</span>°C</p>
+            <p id="dayThreeStatementElement">Clear Sky</p>
+    </div>
+
+    <div class="otherday-box box">
+            <p id="dayFourElement">Monday</p>
+            <p class="icon" id="dayFourIconElement">☀️</p>
+            <p><span id="dayFourTemperatureElement">21</span>°C</p>
+            <p id="dayFourStatementElement">Clear Sky</p>
+    </div>
+</section>
+
+
+</main>
+</div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
